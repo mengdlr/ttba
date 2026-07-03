@@ -1,0 +1,12 @@
+bluesky
+h5py
+numpy
+ophyd
+pexpect
+PyQt5
+pyqtgraph
+PyYAML
+pyzmq
+scipy
+setuptools
+
